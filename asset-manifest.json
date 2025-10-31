@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/ziyad543212-dev/reactportofolio.git/static/css/main.1af4bd42.css",
+    "main.js": "/ziyad543212-dev/reactportofolio.git/static/js/main.53c81317.js",
+    "static/media/api.png": "/ziyad543212-dev/reactportofolio.git/static/media/api.73e3ec7548ca8500be97.png",
+    "static/media/heroImage.png": "/ziyad543212-dev/reactportofolio.git/static/media/heroImage.1eaabb0366b7c0375b69.png",
+    "static/media/waveportal.jpg": "/ziyad543212-dev/reactportofolio.git/static/media/waveportal.665fff08903b077c1e50.jpg",
+    "static/media/webpostman.jpg": "/ziyad543212-dev/reactportofolio.git/static/media/webpostman.4689118f2fcc4d7a6fc5.jpg",
+    "static/media/react.png": "/ziyad543212-dev/reactportofolio.git/static/media/react.0cf951a69d8e58f83f9d.png",
+    "static/media/node.png": "/ziyad543212-dev/reactportofolio.git/static/media/node.952a9ea986dcfa5229ad.png",
+    "static/media/apod.png": "/ziyad543212-dev/reactportofolio.git/static/media/apod.31428ef47f4cfae31236.png",
+    "static/media/nextjs.png": "/ziyad543212-dev/reactportofolio.git/static/media/nextjs.48ddc8121a0fcb543d64.png",
+    "static/media/github.png": "/ziyad543212-dev/reactportofolio.git/static/media/github.3b9e32903aa89111875d.png",
+    "static/media/html.png": "/ziyad543212-dev/reactportofolio.git/static/media/html.2ba4fabc69a89a8f71e6.png",
+    "static/media/tailwind.png": "/ziyad543212-dev/reactportofolio.git/static/media/tailwind.e47ac876b8d4d0bba47a.png",
+    "static/media/css.png": "/ziyad543212-dev/reactportofolio.git/static/media/css.69a82c2d9e45c933a9cb.png",
+    "static/media/iptracker.png": "/ziyad543212-dev/reactportofolio.git/static/media/iptracker.411fd27848c274953cb7.png",
+    "static/media/express.png": "/ziyad543212-dev/reactportofolio.git/static/media/express.1182731d0fa4994589eb.png",
+    "static/media/javascript.png": "/ziyad543212-dev/reactportofolio.git/static/media/javascript.1ccd6ef9bb1f9c84ef00.png",
+    "index.html": "/ziyad543212-dev/reactportofolio.git/index.html",
+    "main.1af4bd42.css.map": "/ziyad543212-dev/reactportofolio.git/static/css/main.1af4bd42.css.map",
+    "main.53c81317.js.map": "/ziyad543212-dev/reactportofolio.git/static/js/main.53c81317.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1af4bd42.css",
+    "static/js/main.53c81317.js"
+  ]
+}
